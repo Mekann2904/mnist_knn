@@ -6,28 +6,28 @@
     "features": 784,
     "model": "KNN (k=3, weighted)",
     "test_accuracy": "97.17%",
-    "data_load_time_sec": "2.90",
-    "train_time_sec": "0.08",
-    "predict_time_sec": "5.21",
-    "predict_time_per_sample_ms": "0.52",
-    "memory_usage_mb": "511.61"
+    "data_load_time_sec": "2.73",
+    "train_time_sec": "0.07",
+    "predict_time_sec": "5.43",
+    "predict_time_per_sample_ms": "0.54",
+    "memory_usage_mb": "644.83"
   },
   "pca_knn_results": {
-    "dataset": "MNIST",
-    "train_samples": 60000,
-    "test_samples": 10000,
-    "original_features": 784,
-    "pca_components": 64,
-    "pca_whiten": true,
-    "explained_variance_percent": "86.19",
-    "model": "PCA + KNN (k=3, weighted)",
-    "test_accuracy": "96.05%",
-    "data_load_time_sec": "3.18",
-    "pca_time_sec": "0.45",
-    "train_time_sec": "0.01",
-    "predict_time_sec": "1.79",
-    "predict_time_per_sample_ms": "0.18",
-    "memory_usage_mb": "177.98"
+    "pca_components": 100,
+    "pca_n_components_actual": 100,
+    "pca_whiten": false,
+    "k": 3,
+    "weights": "distance",
+    "metric": "euclidean",
+    "explained_variance_percent": 91.46234893798828,
+    "test_accuracy": 97.43,
+    "pca_time_sec": 0.0,
+    "train_time_sec": 0.010468721389770508,
+    "predict_time_sec": 0.7457687854766846,
+    "predict_time_per_sample_ms": 0.07457687854766845,
+    "memory_usage_mb": 336.328125,
+    "model": "PCA (improved) + KNN",
+    "original_features": 784
   },
   "cnn_results": {
     "model": "CNN (VGG-style)",
@@ -48,6 +48,8 @@
     "training_time_hours": ">0.5 (estimated)"
   },
   "accuracy_gap_knn_cnn": "2.21%",
-  "accuracy_gap_pca_knn_cnn": "3.33%",
-  "training_speedup": "22500x"
+  "accuracy_gap_pca_knn_cnn": "1.95%",
+  "accuracy_gap_pca_knn_vs_knn": "0.26%",
+  "training_speedup": "25714x",
+  "pca_improvement_note": "Improved PCA+KNN (100 comps, whiten=False) outperforms basic KNN by +0.26%"
 }

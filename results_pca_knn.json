@@ -1,0 +1,17 @@
+{
+  "dataset": "MNIST",
+  "train_samples": 60000,
+  "test_samples": 10000,
+  "original_features": 784,
+  "pca_components": 64,
+  "pca_whiten": true,
+  "explained_variance_percent": "86.19",
+  "model": "PCA + KNN (k=3, weighted)",
+  "test_accuracy": "96.05%",
+  "data_load_time_sec": "3.18",
+  "pca_time_sec": "0.45",
+  "train_time_sec": "0.01",
+  "predict_time_sec": "1.79",
+  "predict_time_per_sample_ms": "0.18",
+  "memory_usage_mb": "177.98"
+}

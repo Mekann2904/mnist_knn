@@ -1,0 +1,53 @@
+{
+  "knn_results": {
+    "dataset": "MNIST",
+    "train_samples": 60000,
+    "test_samples": 10000,
+    "features": 784,
+    "model": "KNN (k=3, weighted)",
+    "test_accuracy": "97.17%",
+    "data_load_time_sec": "2.90",
+    "train_time_sec": "0.08",
+    "predict_time_sec": "5.21",
+    "predict_time_per_sample_ms": "0.52",
+    "memory_usage_mb": "511.61"
+  },
+  "pca_knn_results": {
+    "dataset": "MNIST",
+    "train_samples": 60000,
+    "test_samples": 10000,
+    "original_features": 784,
+    "pca_components": 64,
+    "pca_whiten": true,
+    "explained_variance_percent": "86.19",
+    "model": "PCA + KNN (k=3, weighted)",
+    "test_accuracy": "96.05%",
+    "data_load_time_sec": "3.18",
+    "pca_time_sec": "0.45",
+    "train_time_sec": "0.01",
+    "predict_time_sec": "1.79",
+    "predict_time_per_sample_ms": "0.18",
+    "memory_usage_mb": "177.98"
+  },
+  "cnn_results": {
+    "model": "CNN (VGG-style)",
+    "test_accuracy": "99.38%",
+    "architecture": [
+      "3x3 Conv (16) -> ReLU",
+      "3x3 Conv (16) -> ReLU -> MaxPool",
+      "3x3 Conv (32) -> ReLU",
+      "3x3 Conv (32) -> ReLU -> MaxPool",
+      "3x3 Conv (64) -> ReLU",
+      "3x3 Conv (64) -> ReLU -> MaxPool",
+      "Dense -> ReLU -> Dropout",
+      "Dense -> ReLU -> Dropout",
+      "Dense -> Softmax"
+    ],
+    "optimizer": "Adam",
+    "initialization": "He initialization",
+    "training_time_hours": ">0.5 (estimated)"
+  },
+  "accuracy_gap_knn_cnn": "2.21%",
+  "accuracy_gap_pca_knn_cnn": "3.33%",
+  "training_speedup": "22500x"
+}
